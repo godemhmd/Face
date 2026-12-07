@@ -7,23 +7,26 @@
                                        
                                        FBI
                              [Facebook Informations]
-FBI is an accurate facebook account information gathering, all sensitive information can be easily gathered even though the target converts all of its privacy to (only me), Sensitive information about residence, date of birth, occupation, phone number and email address.
-[ Installation ]
-$ apt update && apt upgrade
-$ apt install git python2
-$ git clone https://github.com/xHak9x/fbi.git
-$ cd fbi
-[ Setup ]
-$ pip2 install -r requirements.txt
-[ Running ]
-$ python2 fbi.py
-[ Screenshot ]
 
-'/home/ali/Desktop/68747470733a2f2f696d6167652e6962622e636f2f694c466844392f6662692e706e67.png' 
+							 markdown
+# اسم المشروع (Face)
+وصف مختصر وواضح لوظيفة المشروع البرمجي.
 
+## متطلبات التشغيل (Requirements)
+يحتاج المشروع إلى لغة Python 3 والمكتبات التالية:
+* `requests`
+* `numpy`
 
-    if you are confused how to use it, please type 'help' to display the help menu
-    [Warn] please turn off your VPN before using this program !!!
-    [Tips] do not overuse this program !!!
+## طريقة التثبيت (Installation)
+لتثبيت المشروع على نظام لينكس، نفّذ الأوامر التالية بالترتيب:
 
-Bitcoin: 1A3a1p22EHXWq7muYZc9rGTmRGaithMnjR
+```bash
+git clone https://github.com
+cd Face
+pip install -r requirements.txt
+```
+
+## طريقة التشغيل (Usage)
+```bash
+python3 face.py
+```
